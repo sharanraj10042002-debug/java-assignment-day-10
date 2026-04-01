@@ -1,0 +1,62 @@
+1. How map differs from other collection interface? Explain with an example program
+2. Explain the scenario like when to go with manual testing and automation testing
+
+- Map is a collection interface that stores key-value pairs other collection
+  interfaces like List and Queue store individual elements.
+- Map does not allow duplicate keys List allows duplicate elements and 
+  Set does not allow duplicate elements.
+- Map is used to store data in a key-value format 
+  collection interfaces are used to store data in a linear or sequential format.
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Main {
+    public static void main(String[] args) {
+        // Create a Map
+        Map<String, Integer> studentAges = new HashMap<>();
+        studentAges.put("sharan", 20);
+        studentAges.put("raja", 22);
+        studentAges.put("shakthi", 21);
+
+        // Print the Map
+        System.out.println("Student Ages:");
+        for (Map.Entry<String, Integer> entry : studentAges.entrySet()) {
+            System.out.println(entry.getKey() + ": " + entry.getValue());
+        }
+
+        // Access a value using a key
+        System.out.println("sharan"age: " + studentAges.get("John"));
+
+        // Update a value
+        studentAges.put("sharan", 25);
+        System.out.println("sharan" updated age: " + studentAges.get("sharan"));
+    }
+}
+
+Output:
+
+Student Ages:
+sharan: 20
+raja: 22
+shakthi: 21
+sharan's age: 20
+sharan's updated age: 25
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Manual Testing:
+
+- Exploratory Testing: When you're testing a new feature or application without any prior knowledge, manual testing is best.
+- Usability Testing: When you need to test the user experience, manual testing is ideal. You can observe how users interact with the application and identify usability issues.
+- Ad-hoc Testing: When you need to test a specific scenario or functionality quickly, manual testing is faster. You can test the scenario without writing any code or creating test scripts.
+- Low-priority Test Cases: When test cases are low-priority or have a low impact on the application, manual testing might be sufficient.
+
+Automation Testing:
+
+- Regression Testing: When you need to test a large number of test cases repeatedly, automation testing is best. It saves time and effort in the long run.
+- Repetitive Tasks: When you have repetitive tasks that need to be executed multiple times, automation testing is ideal. It reduces manual effort and increases efficiency.
+- High-priority Test Cases: When test cases are high-priority or have a high impact on the application, automation testing is best. It ensures that critical functionality is working as expected.
+- Large Test Suites: When you have a large number of test cases, automation testing is more efficient. It allows you to execute tests quickly and cover a large test surface.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
